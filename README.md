@@ -15,7 +15,7 @@ Site institucional desenvolvido para uma página web.
 
 ## 👤 Como interagir com o projeto
 
-Acesse o [Link](https://dogs-wine.vercel.app/)
+Acesse o [Link](https://editaoryza.com.br/)
 
 <br>
 
